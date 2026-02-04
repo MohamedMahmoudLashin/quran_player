@@ -1,6 +1,16 @@
 import 'surah_model.dart';
 
 final List<SurahModel> surahs= [
+  SurahModel('Al-Fatihah', 1),
+  SurahModel('Al-Baqarah', 2),
+  SurahModel('Ali Imran', 3),
+  SurahModel('An-Nisa', 4),
+  SurahModel('Al-Maidah', 5),
+  SurahModel('Al-Anam', 6),
+  SurahModel('Al-Araf', 7),
+  SurahModel('Al-Anfal', 8),
+  SurahModel('At-Tawbah', 9),
+  SurahModel('Yunus', 10),
   SurahModel('Hud', 11),
   SurahModel('Yusuf', 12),
   SurahModel('Ar-Ra’d', 13),

@@ -17,7 +17,17 @@ The app supports **Play / Pause** and automatically plays the next surah after t
 
 ## Screenshots
 
-![App Screenshot](assets/screenshot.png)
+![App Screenshot](assets/screenshot-1.png)
+![App Screenshot](assets/screenshot-2.png)
+![App Screenshot](assets/screenshot-3.png)
+![App Screenshot](assets/screenshot-4.png)
+![App Screenshot](assets/screenshot-5.png)
+![App Screenshot](assets/screenshot-6.png)
+![App Screenshot](assets/screenshot-7.png)
+![App Screenshot](assets/screenshot-8.png)
+![App Screenshot](assets/screenshot-9.png)
+![App Screenshot](assets/screenshot-10.png)
+
 
 ---
 
